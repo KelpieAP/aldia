@@ -75,35 +75,6 @@ sequenceDiagram
 
 ---
 
-## Cómo correrlo localmente y desplegar en Render
-
-### Local
-1. Copia `.env.example` a `.env` y agrega tu API Key exclusiva de AlDía:
-   ```env
-   PORT=3004
-   PUBLIC_BASE_URL=http://localhost:3004
-   PEY_API_KEY=sk_live_...
-   PEY_WEBHOOK_SECRET=whsec_...
-   GITHUB_REPO_URL=https://github.com/TU-USUARIO/aldia
-   ```
-2. Instala dependencias, compila y arranca:
-   ```bash
-   npm install
-   npm run build
-   npm start
-   ```
-   *(En Windows PowerShell usa `npm.cmd`).*
-
-### En Render (HTTPS gratis con `render.yaml`)
-1. Sube este repositorio a GitHub (sin `.env`, `node_modules` ni `data/`).
-2. Crea un **Web Service** en Render conectado al repo.
-3. Configura en Render: `PEY_API_KEY`, `PUBLIC_BASE_URL`, `PEY_WEBHOOK_SECRET` y `GITHUB_REPO_URL`.
-4. En `portal.pey.mx` registra el webhook:
-   - URL: `https://TU-APP.onrender.com/api/webhooks/pey`
-   - Eventos: `codi.pn.payment_received` y `codi.qr.payment_received`
-
----
-
 ## Documentación de pey
 
 - Documentación oficial: https://docs.pey.mx
