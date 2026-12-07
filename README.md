@@ -2,7 +2,7 @@
 
 Cobranza automática de mensualidades con **CoDi® Push / QR** vía **pey** y activación instantánea de **Pase QR de acceso** para gimnasios, academias y condominios.
 
-*Demo en vivo: https://aldia-apht.onrender.com · Video (máx. 3 min): `[URL-DEL-VIDEO-AQUI]`*
+*Demo en vivo: https://aldia-apht.onrender.com · Video (máx. 3 min): https://youtu.be/A9Dfuy7R_Jc*
 
 > **Por qué nace:** Cada inicio de mes, gimnasios de barrio, escuelas y condominios pierden horas cobrando por WhatsApp y revisando capturas de transferencia sin referencia. AlDía automatiza el cobro directo al banco del socio y habilita su credencial digital en segundos.
 
