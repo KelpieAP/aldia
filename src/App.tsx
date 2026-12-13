@@ -420,6 +420,23 @@ export default function App() {
               <HelpCircle className="h-3.5 w-3.5" />
               Cómo funciona
             </button>
+                        <a
+              href="https://youtu.be/A9Dfuy7R_Jc"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-3 py-1.5 text-xs font-semibold text-neutral-800 hover:bg-neutral-100"
+            >
+              <span>▶</span>
+              Video Demo
+            </a>
+            <a
+              href="https://wa.me/?text=Hola,%20paga%20tu%20cobro%20CoDi%20($0%20comisi%C3%B3n)%20aqu%C3%AD:%20https://aldia-apht.onrender.com"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-900 hover:bg-emerald-100"
+            >
+              WhatsApp
+            </a>
             {config?.githubRepoUrl ? (
               <a
                 href={config.githubRepoUrl}
