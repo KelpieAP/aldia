@@ -528,7 +528,17 @@ export default function App() {
               </div>
             </div>
 
-            {/* 4 Clean KPI Cards */}
+                    {/* Quick-start 3-step bar */}
+        <div className=" flex flex-wrap items-center justify-center gap-2 rounded-2xl border border-black/10 bg-white/90 px-4 py-2.5 text-xs font-medium text-neutral-700 shadow-2xs">
+          <span className="font-bold text-neutral-900">Cómo probar en 3 pasos:</span>
+          <span className="rounded-full bg-neutral-100 px-3 py-1">1. Elige miembro con cuota pendiente</span>
+          <span className="text-neutral-400">→</span>
+          <span className="rounded-full bg-emerald-50 px-3 py-1 font-semibold text-emerald-800">2. Cobra con CoDi® ($0.01 Demo)</span>
+          <span className="text-neutral-400">→</span>
+          <span className="rounded-full bg-neutral-100 px-3 py-1">3. Recibo conciliado al instante</span>
+        </div>
+
+        {/* 4 Clean KPI Cards */}
             <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
               <div className="rounded-2xl border border-[#E5E2DC] bg-white p-4">
                 <p className="text-xs font-medium text-gray-500">Cobrado del mes</p>
