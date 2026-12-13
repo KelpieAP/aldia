@@ -107,4 +107,4 @@ Todo el desarrollo funcional y la integración con el API de pey se construyeron
 
 ## Autoría
 
-Proyecto desarrollado para el **Hackatón México 2026** — creado por **Kelpie Alcalá** con asistencia de **Antigravity**.
+Proyecto desarrollado para el **Hackatón México 2026** — creado por **Kelpie Alcalá**.

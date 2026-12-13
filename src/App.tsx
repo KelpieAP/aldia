@@ -271,8 +271,7 @@ export default function App() {
         </button>
         <p className="mt-4 max-w-md text-center text-[11px] leading-relaxed text-gray-500">
           Proyecto desarrollado para el <strong>Hackatón México 2026</strong> · Creado por{' '}
-          <strong className="text-gray-800">Kelpie Alcalá</strong> con asistencia de{' '}
-          <strong className="text-gray-800">Antigravity</strong>.
+          <strong className="text-gray-800">Kelpie Alcalá</strong>.
           <br />
           <strong>AlDía</strong> integra pagos CoDi® mediante el API de pey. No es un producto
           oficial de pey ni de Banco de México.{' '}
@@ -685,7 +684,7 @@ export default function App() {
             <div className="space-y-1 border-t border-[#E5E2DC] pt-5 text-center text-[11px] text-gray-500">
               <p className="text-xs font-medium text-gray-800">
                 Proyecto desarrollado para el <strong>Hackatón México 2026</strong> · Creado por{' '}
-                <strong>Kelpie Alcalá</strong> con asistencia de <strong>Antigravity</strong>.
+                <strong>Kelpie Alcalá</strong>.
               </p>
               <p>
                 <strong>AlDía</strong> integra pagos CoDi® mediante el API de pey. No es un producto
