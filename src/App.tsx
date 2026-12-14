@@ -16,7 +16,6 @@ import { MemberMobilePreview } from './components/MemberMobilePreview';
 import { AddMemberModal } from './components/AddMemberModal';
 import { LegalModal } from './components/LegalModals';
 import { ProjectStorySection } from './components/ProjectStorySection';
-import { LiveEngineShowcase } from './components/LiveEngineShowcase';
 import { CompactMenu } from './components/CompactMenu';
 import { RevealSection } from './components/RevealSection';
 
@@ -244,7 +243,7 @@ export default function App() {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-[#F5F4F0] p-4">
         {toast && (
-          <div className="fixed top-4 right-4 z-50 rounded-2xl border border-[#E5E2DA] bg-white px-4 py-3 text-xs font-semibold shadow-lg">
+          <div className="fixed bottom-5 right-5 z-[80] pointer-events-auto rounded-2xl border border-[#E5E2DA] bg-white px-4 py-3 text-xs font-semibold shadow-lg">
             {toast.text}
           </div>
         )}
@@ -296,11 +295,15 @@ export default function App() {
     org && org.totalExpectedMxn > 0
       ? Math.min(100, Math.round((org.totalCollectedMxn / org.totalExpectedMxn) * 100))
       : 0;
+  const paidMembersPct =
+    org && org.members.length > 0
+      ? Math.min(100, Math.round((org.paidCount / org.members.length) * 100))
+      : 0;
 
   return (
     <div className="min-h-screen bg-[#F5F4F0] text-[#182322] lg:grid lg:grid-cols-[260px_1fr]">
       {toast && (
-        <div className="fixed top-4 right-4 z-50 max-w-sm rounded-2xl border border-[#E5E2DA] bg-white px-4 py-3 text-xs font-semibold shadow-lg">
+        <div className="fixed bottom-5 right-5 z-[80] pointer-events-auto max-w-sm rounded-2xl border border-[#E5E2DA] bg-white px-4 py-3 text-xs font-semibold shadow-lg">
           <div className="flex items-center gap-2">
             <span className={`h-2 w-2 rounded-full ${toast.type === 'ok' ? 'bg-emerald-600' : 'bg-amber-600'}`} />
             <span>{toast.text}</span>
@@ -456,7 +459,7 @@ export default function App() {
                 <div className="rounded-2xl border border-[#E5E2DA] bg-white p-6">
                   <div className="text-xs text-slate-500">Socios al corriente</div>
                   <div className="mt-1.5 text-3xl font-bold text-[#0F766E]">
-                    {collectedPct}% ({org.paidCount}/{org.members.length})
+                    {paidMembersPct}% ({org.paidCount}/{org.members.length})
                   </div>
                 </div>
                 <div className="rounded-2xl border border-[#E5E2DA] bg-white p-6">
@@ -560,10 +563,6 @@ export default function App() {
                 isDemoPesoMode={isDemoPesoMode}
                 onSelectMember={(id) => setSelectedMemberId(id)}
               />
-            </RevealSection>
-
-            <RevealSection delayMs={100}>
-              <LiveEngineShowcase />
             </RevealSection>
 
             <RevealSection delayMs={120}>

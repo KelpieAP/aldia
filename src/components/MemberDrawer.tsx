@@ -276,7 +276,7 @@ export function MemberDrawer({
                 }`}
               >
                 <Smartphone className="h-3.5 w-3.5 text-emerald-700" />
-                Push (/codi/pn)
+                Cobro Push CoDi®
               </button>
               <button
                 type="button"
@@ -286,7 +286,7 @@ export function MemberDrawer({
                 }`}
               >
                 <QrCode className="h-3.5 w-3.5 text-emerald-700" />
-                QR (/codi/qr)
+                Código QR CoDi®
               </button>
             </div>
 
@@ -406,7 +406,12 @@ export function MemberDrawer({
             { label: 'Comisión bancaria', value: '$0.00 MXN' },
           ]}
           totalLabel="Mensualidad pagada con CoDi®"
-          totalValue={`$${(member.chargedAmountMxn ?? member.monthlyFeeMxn).toFixed(2)} MXN`}
+          totalValue={`$${member.monthlyFeeMxn.toFixed(2)} MXN`}
+          demoNote={
+            member.chargedAmountMxn === 0.01
+              ? 'Modo Demo Jurado: cobro real enviado a Banxico CoDi® por $0.01 MXN'
+              : undefined
+          }
           qrDataUrl={member.accessQrDataUrl}
           qrCaption="Pase QR de acceso al club"
         />
