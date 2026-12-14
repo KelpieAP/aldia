@@ -16,6 +16,7 @@ import type {
   PeyMethod,
   SystemConfigStatus,
 } from '../../shared/types';
+import { ReceiptModal } from './ReceiptModal';
 
 interface MemberDrawerProps {
   member: MemberRecord;
@@ -43,6 +44,7 @@ export function MemberDrawer({
   const [charging, setCharging] = useState(false);
   const [confirmingSandbox, setConfirmingSandbox] = useState(false);
   const [testingIdemp, setTestingIdemp] = useState(false);
+  const [showReceiptModal, setShowReceiptModal] = useState(false);
   const [gateCheck, setGateCheck] = useState<{ allowed: boolean; reason: string } | null>(null);
   const [checkingGate, setCheckingGate] = useState(false);
   const [pushError, setPushError] = useState<string | null>(null);
@@ -371,7 +373,7 @@ export function MemberDrawer({
           <div className="no-print flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#E5E2DC] bg-[#F8F7F4] p-3.5 text-xs">
             <button
               type="button"
-              onClick={() => window.print()}
+              onClick={() => setShowReceiptModal(true)}
               className="flex cursor-pointer items-center gap-1.5 font-semibold text-gray-800 hover:underline"
             >
               <Printer className="h-3.5 w-3.5" />
@@ -389,6 +391,26 @@ export function MemberDrawer({
           </div>
         )}
       </div>
+      {showReceiptModal && (
+        <ReceiptModal
+          onClose={() => setShowReceiptModal(false)}
+          accentColor="#0F2E2C"
+          badgeText="MENSUALIDAD AL DÍA · CODI® $0 COMISIÓN"
+          title={org.name}
+          subtitle={`${org.category} · ${org.billingPeriod}`}
+          folio={member.accessCode || member.numRef}
+          rows={[
+            { label: 'Socio', value: member.fullName, bold: true },
+            { label: 'Plan', value: member.planLabel },
+            { label: 'Código de acceso', value: member.accessCode || 'ACTIVO' },
+            { label: 'Comisión bancaria', value: '$0.00 MXN' },
+          ]}
+          totalLabel="Mensualidad pagada con CoDi®"
+          totalValue={`$${(member.chargedAmountMxn ?? member.monthlyFeeMxn).toFixed(2)} MXN`}
+          qrDataUrl={member.accessQrDataUrl}
+          qrCaption="Pase QR de acceso al club"
+        />
+      )}
     </div>
   );
 
