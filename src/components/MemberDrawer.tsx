@@ -386,7 +386,7 @@ export function MemberDrawer({
               className="flex cursor-pointer items-center gap-1 rounded-full border border-[#E5E2DC] bg-white px-3 py-1 text-[11px] font-semibold text-gray-700 hover:border-[#102A26]"
             >
               <ShieldCheck className="h-3.5 w-3.5 text-emerald-700" />
-              {testingIdemp ? 'Probando...' : `Idempotencia (${member.idempotencyBlocked})`}
+              {testingIdemp ? 'Probando...' : `Anti-duplicado (${member.idempotencyBlocked})`}
             </button>
           </div>
         )}
