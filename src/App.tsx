@@ -19,6 +19,7 @@ import { MemberMobilePreview } from './components/MemberMobilePreview';
 import { AddMemberModal } from './components/AddMemberModal';
 import { LegalModal } from './components/LegalModals';
 import { ProjectStorySection } from './components/ProjectStorySection';
+import { LiveEngineShowcase } from './components/LiveEngineShowcase';
 
 interface OrgSummary {
   id: string;
@@ -702,7 +703,8 @@ export default function App() {
               onSelectMember={(id) => setSelectedMemberId(id)}
             />
 
-            <ProjectStorySection
+            <LiveEngineShowcase />
+        <ProjectStorySection
               githubRepoUrl={config?.githubRepoUrl}
               onOpenCodeModal={() => setLegalModal('code')}
             />
