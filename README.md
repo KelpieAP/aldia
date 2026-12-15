@@ -4,6 +4,28 @@ Cobranza automática de mensualidades con **CoDi® Push / QR** vía **pey** y ac
 
 - **Demo en vivo:** https://aldia-apht.onrender.com
 - **Video Demo (YouTube):** https://youtu.be/A9Dfuy7R_Jc
+
+<!-- HACKATON-CRITERIA-START -->
+## Guía rápida para el Jurado (5 Criterios Oficiales · Hackatón México 2026)
+
+> Cada fila enlaza al segundo exacto del video demo (`0:47`) y al archivo de código en este repositorio:
+
+| Criterio Oficial (Peso) | Segundo en Video | Qué demuestra | Evidencia en Código |
+| :--- | :---: | :--- | :--- |
+| **1. Uso de CoDi® y API de `pey` (30%)** | [`0:09` Generación QR](https://youtu.be/A9Dfuy7R_Jc?t=9) · [`0:17` Escaneo real](https://youtu.be/A9Dfuy7R_Jc?t=17) | Generación de QR CoDi® real en producción + escaneo en app bancaria | [server/peyClient.ts](server/peyClient.ts) |
+| **2. Impacto y relevancia (25%)** | [`0:00` Problema](https://youtu.be/A9Dfuy7R_Jc?t=0) · [`0:25` Ahorro 4.06%](https://youtu.be/A9Dfuy7R_Jc?t=25) | Gimnasios, estudios y clubes automatizan mensualidades con 0% de comisión bancaria | [README.md](README.md) |
+| **3. Experiencia y diseño (15%)** | [`0:09` Flujo UX](https://youtu.be/A9Dfuy7R_Jc?t=9) | Padrón en vivo con indicador al corriente, cobro QR/Push en 1 clic y pase QR de acceso | [src/App.tsx](src/App.tsx) |
+| **4. Ejecución técnica (15%)** | [`0:25` Webhook e Idempotencia](https://youtu.be/A9Dfuy7R_Jc?t=25) | Webhook HMAC-SHA256, validación de acceso en recepción (`Acceso Permitido`) e idempotencia SQLite | [server/index.ts](server/index.ts) · [server/db.ts](server/db.ts) |
+| **5. Originalidad (15%)** | [`0:00` Propuesta](https://youtu.be/A9Dfuy7R_Jc?t=0) · [`0:33` Ventajas](https://youtu.be/A9Dfuy7R_Jc?t=33) | Conecta cobranza recurrente CoDi® directamente con el control de acceso QR en recepción | [src/App.tsx](src/App.tsx) |
+
+## Ventajas clave frente a otras propuestas
+
+- **Demo web en 1 clic (sin descargas ni APKs):** funciona directo en cualquier navegador móvil o de escritorio sin instalar apps.
+- **Código 100% abierto y auditable:** frontend + backend completos en GitHub con validación de tipos y build en producción.
+- **Uso multi-endpoint real de `pey`:** `POST /codi/qr` + `POST /codi/pn` (Push) + Standard Webhooks HMAC-SHA256.
+- **Cobros reales a `$0.01 MXN`:** modo jurado activo en producción para validar con cualquier app bancaria de México.
+<!-- HACKATON-CRITERIA-END -->
+
 > **Por qué nace:** Cada inicio de mes, gimnasios de barrio, escuelas y condominios pierden horas cobrando por WhatsApp y revisando capturas de transferencia sin referencia. AlDía automatiza el cobro directo al banco del socio y habilita su credencial digital en segundos.
 
 ---
