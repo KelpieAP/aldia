@@ -327,7 +327,7 @@ export default function App() {
             });
           }}
           peyMode={config?.peyMode}
-          videoUrl="https://youtu.be/A9Dfuy7R_Jc"
+          videoUrl="https://youtu.be/T37N61m34jE"
           githubRepoUrl={config?.githubRepoUrl}
           onReset={() => void handleReset()}
           resetting={resetting}
@@ -403,7 +403,7 @@ export default function App() {
                 });
               }}
               peyMode={config?.peyMode}
-              videoUrl="https://youtu.be/A9Dfuy7R_Jc"
+              videoUrl="https://youtu.be/T37N61m34jE"
               githubRepoUrl={config?.githubRepoUrl}
               onReset={() => void handleReset()}
               resetting={resetting}
