@@ -1,5 +1,7 @@
 # AlDía
 
+[![CI](https://github.com/KelpieAP/aldia/actions/workflows/ci.yml/badge.svg)](https://github.com/KelpieAP/aldia/actions/workflows/ci.yml)
+
 Cobranza automática de mensualidades con **CoDi® Push / QR** vía **pey** y activación instantánea de **Pase QR de acceso** para gimnasios, academias y condominios.
 
 - **Demo en vivo:** https://aldia-apht.onrender.com
